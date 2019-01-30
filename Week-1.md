@@ -10,4 +10,4 @@ Shantanu Nair: https://github.com/KamikaziTaz1/code2_test/tree/master/homework1:
 
 Yu-Ying Lee: https://github.com/leey611/code2_test
 
-Sharon Oh: https://github.com/sharonohmg/CODE2
+Sharon Oh: https://github.com/sharonohmg/CODE2/tree/master/WEEK1
