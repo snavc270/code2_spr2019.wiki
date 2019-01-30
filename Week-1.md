@@ -1,6 +1,7 @@
 ## Week 1 
 
-[NAME](link) 
+[NAME](link)
+ 
 Cierra King: https://github.com/kingco4/code2/tree/master/Week1
 
 Maya Mitrasinovic: https://github.com/mayamitra/code2/tree/master/week1/week1_homework
