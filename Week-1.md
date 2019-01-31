@@ -15,3 +15,5 @@ Yu-Ying Lee: https://github.com/leey611/code2_test
 Sharon Oh: https://github.com/sharonohmg/CODE2/tree/master/WEEK1
 
 Deanna Siguenza: https://github.com/deannadarling/code2_test/tree/master/firsthw
+
+Michelle Nee https://github.com/Neem339/Code-2-/tree/master/Week%201
