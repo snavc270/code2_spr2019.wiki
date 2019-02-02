@@ -19,3 +19,5 @@ Deanna Siguenza: https://github.com/deannadarling/code2_test/tree/master/firsthw
 Daniel Han: https://github.com/hand052/Code2-Hw/tree/master/week%201
 
 Michelle Nee https://github.com/Neem339/Code-2-/tree/master/Week%201
+
+Mariana Chahrouri https://github.com/Marchahr/code2/tree/master/Week1
