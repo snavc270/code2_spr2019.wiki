@@ -21,3 +21,5 @@ Daniel Han: https://github.com/hand052/Code2-Hw/tree/master/week%201
 Michelle Nee https://github.com/Neem339/Code-2-/tree/master/Week%201
 
 Mariana Chahrouri https://github.com/Marchahr/code2/tree/master/Week1
+
+Jiyuan Zhan: https://github.com/Jzhan170/Code2REPO/tree/master/week1
