@@ -1,1 +1,1 @@
-## Chan Ju Park - https://github.com/snavc270/code2_spr2019.wiki.git
+## Chan Ju Park - https://github.com/passsist11/code2_test/tree/master/code2/Week1
