@@ -15,3 +15,5 @@
 [Jiyuan Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week2/week2hw)
 
 [Chan Ju Park](https://github.com/passsist11/code2_test/tree/master/code2/Week2/week2_hw1)
+
+[Mariana Chahrouri] (https://github.com/Marchahr/code2/tree/master/Week2/Week2_HW2_0)
