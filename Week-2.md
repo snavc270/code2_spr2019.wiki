@@ -2,4 +2,4 @@
 
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week2/week2_homework)
 
-[Cindy](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_2)
+[Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_2)
