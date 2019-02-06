@@ -8,4 +8,4 @@
 
 [Yu-Ying](https://github.com/leey611/code2/tree/master/week2/week2hwarray)
 
-[Cierra King] (https://github.com/kingco4/code2/tree/master/Week2)
+[Cierra King](https://github.com/kingco4/code2/tree/master/Week2)
