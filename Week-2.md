@@ -3,3 +3,5 @@
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week2/week2_homework)
 
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_2)
+
+[Shantanu Nair]https://github.com/KamikaziTaz1/code2_test/tree/master/Week2HW
