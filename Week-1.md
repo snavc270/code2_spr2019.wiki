@@ -16,6 +16,8 @@ Sharon Oh: https://github.com/sharonohmg/CODE2/tree/master/WEEK1
 
 Deanna Siguenza: https://github.com/deannadarling/code2_test/tree/master/firsthw
 
+[Chan Ju Park](https://github.com/passsist11/code2_test/tree/master/code2/Week1)
+
 Daniel Han: https://github.com/hand052/Code2-Hw/tree/master/week%201
 
 Michelle Nee https://github.com/Neem339/Code-2-/tree/master/Week%201
