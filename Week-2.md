@@ -9,3 +9,5 @@
 [Yu-Ying](https://github.com/leey611/code2/tree/master/week2/week2hwarray)
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week2)
+
+[deanna siguenza](https://github.com/deannadarling/code2_test/tree/master/week3)
