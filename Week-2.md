@@ -5,3 +5,5 @@
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_2)
 
 [Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Week2HW)
+
+[Yu-Ying](https://github.com/leey611/code2/tree/master/week2/week2hwarray)
