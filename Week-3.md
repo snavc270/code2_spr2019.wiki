@@ -4,4 +4,4 @@
 
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreaker)
 
-[Daniel Han}(https://github.com/hand052/Code2-Hw/tree/master/week%203)
+[Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%203)
