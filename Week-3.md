@@ -1,3 +1,4 @@
 ## Week 3
 
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week3/week3_brickBreaker)
+[Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreaker)
