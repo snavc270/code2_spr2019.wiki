@@ -14,4 +14,4 @@
 
 [Yu-Ying Lee](https://github.com/leey611/code2/tree/master/week3/week3hw)
 
-[Thaw Dar] (https://github.com/dar1121/brickballer)
+[Thaw Dar](https://github.com/dar1121/brickballer)
