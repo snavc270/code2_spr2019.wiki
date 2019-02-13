@@ -9,3 +9,5 @@
 [Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week3/week3_BrickBreaker)
 
 [Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Brickbreaker)
+
+[Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Brick_Game)
