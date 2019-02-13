@@ -5,3 +5,5 @@
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreaker)
 
 [Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%203)
+
+[Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week3/week3_BrickBreaker)
