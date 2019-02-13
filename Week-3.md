@@ -13,3 +13,5 @@
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Brick_Game)
 
 [Yu-Ying Lee](https://github.com/leey611/code2/tree/master/week3/week3hw)
+
+[Thaw Dar] (https://github.com/dar1121/brickballer)
