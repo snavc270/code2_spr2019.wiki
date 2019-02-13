@@ -7,3 +7,5 @@
 [Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%203)
 
 [Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week3/week3_BrickBreaker)
+
+[Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Brickbreaker)
