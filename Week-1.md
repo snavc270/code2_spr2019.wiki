@@ -26,4 +26,4 @@ Mariana Chahrouri https://github.com/Marchahr/code2/tree/master/Week1
 
 Jiyuan Zhan: https://github.com/Jzhan170/Code2REPO/tree/master/week1
 
-Dita Zanelli : https://github.com/ditazan/code2/tree/master/hw1
+[Dita Zanelli](https://github.com/ditazan/code2/tree/master/hw1)
