@@ -13,3 +13,5 @@ Post your week 5 homework here!
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_5)
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week%205)
+
+[deanna siguenza (https://github.com/deannadarling/code2_test/tree/master/week5hw/switchhomework)
