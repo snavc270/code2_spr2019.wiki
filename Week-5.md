@@ -5,3 +5,5 @@ Post your week 5 homework here!
 [Chan Ju Park](https://github.com/passsist11/code2_test/tree/master/code2/Week5HW/W5_HW)
 
 [Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Week5HW)
+
+[David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week5/week5hw)
