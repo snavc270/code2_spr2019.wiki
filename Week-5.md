@@ -3,3 +3,5 @@ Post your week 5 homework here!
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week5/week5_hw)
 
 [Chan Ju Park](https://github.com/passsist11/code2_test/tree/master/code2/Week5HW/W5_HW)
+
+[Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Week5HW)
