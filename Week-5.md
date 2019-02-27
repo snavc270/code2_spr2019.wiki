@@ -14,4 +14,4 @@ Post your week 5 homework here!
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week%205)
 
-[deanna siguenza (https://github.com/deannadarling/code2_test/tree/master/week5hw/switchhomework)
+[deanna siguenza] (https://github.com/deannadarling/code2_test/tree/master/week5hw/switchhomework)
