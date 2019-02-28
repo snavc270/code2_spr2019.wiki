@@ -17,3 +17,5 @@ Post your week 5 homework here!
 [deanna siguenza](https://github.com/deannadarling/code2_test/tree/master/week5hw/switchhomework)
 
 [Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week5_Switches_HW)
+
+[Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/Week5Hw)
