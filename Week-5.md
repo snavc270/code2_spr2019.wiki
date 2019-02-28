@@ -20,4 +20,4 @@ Post your week 5 homework here!
 
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/Week5Hw)
 
-[dita](https://github.com/ditazan/code2/tree/homeworks)
+[dita](https://github.com/ditazan/code2/tree/homeworks/week_5)
