@@ -22,4 +22,4 @@ Post your week 5 homework here!
 
 [dita](https://github.com/ditazan/code2/tree/homeworks/week_5)
 
-[Daniel Han] (https://github.com/hand052/Code2-Hw/tree/master/week%205)
+[Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%205)
