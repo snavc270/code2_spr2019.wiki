@@ -2,4 +2,4 @@
 
 [Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week%206%20HW)
 
-[Shantanu Nair] (https://github.com/KamikaziTaz1/code2_test/tree/master/Week6HW)
+[Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Week6HW)
