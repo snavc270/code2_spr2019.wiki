@@ -5,3 +5,5 @@
 [Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/Week6HW)
 
 [Yu-Ying Lee](https://github.com/leey611/code2/tree/master/week6)
+
+[David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week6/Week6HW)
