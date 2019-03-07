@@ -13,3 +13,5 @@
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week6/week6_brickBreakerUPDATED)
 
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_6)
+
+[Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%206/brick_break)
