@@ -11,3 +11,5 @@
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreakerImportData)
 
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week6/week6_brickBreakerUPDATED)
+
+[Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/Homework/Week_6)
