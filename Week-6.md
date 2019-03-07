@@ -8,6 +8,6 @@
 
 [David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week6/Week6HW)
 
-[Esther Nam] (https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreakerImportData)
+[Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/brickBreakerImportData)
 
 [Maya Mitrasinovic](https://github.com/mayamitra/code2/tree/master/week6/week6_brickBreakerUPDATED)
