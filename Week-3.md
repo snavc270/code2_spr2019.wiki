@@ -19,3 +19,5 @@
 [Michelle](https://github.com/Neem339/Code-2- )
 
 [Cierra](https://github.com/kingco4/code2/tree/master/Week3/BrickBreaker)
+
+[David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week3/brickBreaker)
