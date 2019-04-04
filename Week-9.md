@@ -1,6 +1,6 @@
 Post your markov chain hw
 
-dar - [markov story generator](https://github.com/dar1121/code2/tree/master/markov_story_generator)
+[Dar](https://github.com/dar1121/code2/tree/master/markov_story_generator)
 
 [Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%209/chain)
 
