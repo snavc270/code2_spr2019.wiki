@@ -11,4 +11,5 @@ Post your markov chain hw
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/Week9Hw)
 
 [Mariana Chahrouri](https://github.com/Marchahr/code2/blob/master/Midterm/Week9_HW/Week9_HW.pde)
-[dita] (https://github.com/ditazan/code2/tree/homeworks/my_son_is_gay)
+
+**dita** (https://github.com/ditazan/code2/tree/homeworks/my_son_is_gay)
