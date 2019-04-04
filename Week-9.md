@@ -12,4 +12,4 @@ Post your markov chain hw
 
 [Mariana Chahrouri](https://github.com/Marchahr/code2/blob/master/Midterm/Week9_HW/Week9_HW.pde)
 
-**dita** (https://github.com/ditazan/code2/tree/homeworks/my_son_is_gay)
+[dita](https://github.com/ditazan/code2/tree/homeworks/my_son_is_gay)
