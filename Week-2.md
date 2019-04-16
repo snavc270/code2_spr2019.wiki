@@ -23,3 +23,5 @@
 [Dita](https://github.com/ditazan/code2/tree/master/hw2/rose_visualizer)
 
 [Michelle](https://github.com/Neem339/Code-2-)
+
+[Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK2)
