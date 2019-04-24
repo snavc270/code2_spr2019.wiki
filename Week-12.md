@@ -5,3 +5,5 @@
 [Esther Nam](https://github.com/esthernam1/Code-2/tree/master/Desktop/Code%202/Week12/Week12_Solar)
 
 [Shantanu Nair](https://github.com/KamikaziTaz1/code2_test/tree/master/sun_inClass)
+
+[Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/In%20Class/Solar_System)
