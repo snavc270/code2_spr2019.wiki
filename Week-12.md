@@ -9,3 +9,5 @@
 [Cindy Fan](https://github.com/bejcindy/Code-2/tree/master/In%20Class/Solar_System)
 
 [David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week12/week12_solarsystem)
+
+[Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week12_Sun_HW)
