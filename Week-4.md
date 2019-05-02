@@ -18,4 +18,4 @@
 
 [David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week3/brickBreaker)
 
-[Sharon] (https://github.com/sharonohmg/CODE2/tree/master/WEEK4/Week_4)
+[Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK4/Week_4)
