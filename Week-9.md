@@ -17,3 +17,5 @@ Post your markov chain hw
 [Yu-Ying Lee](https://github.com/leey611/code2/tree/master/week9)
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week9/HOMEWORK)
+
+[Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK9/WEEK_9)
