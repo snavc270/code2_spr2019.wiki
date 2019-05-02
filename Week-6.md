@@ -17,3 +17,5 @@
 [Daniel Han](https://github.com/hand052/Code2-Hw/tree/master/week%206/brick_break)
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week%207)
+
+[Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK6/Week_6)
