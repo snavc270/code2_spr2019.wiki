@@ -23,3 +23,5 @@
 [David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week3/brickBreaker)
 
 [Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK3)
+
+[Chan](https://github.com/passsist11/code2_test-1/tree/master/week3)
