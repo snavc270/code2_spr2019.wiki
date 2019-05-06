@@ -19,3 +19,5 @@ Post your hw from week 10 here!
 [Dar](https://github.com/dar1121/code2/tree/master/perlin_noise) 
 
 [Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK10)
+
+[Chan](https://github.com/passsist11/code2_test-1/tree/master/Week_10_HW)
