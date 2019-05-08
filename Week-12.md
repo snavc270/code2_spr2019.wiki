@@ -10,6 +10,6 @@
 
 [David Zhan](https://github.com/Jzhan170/Code2REPO/tree/master/week12/week12_solarsystem)
 
-[Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week12_Sun_HW)]
+[Mariana Chahrouri](https://github.com/Marchahr/code2/tree/master/Week12_Sun_HW)
 
 [Cierra King](https://github.com/kingco4/code2/tree/master/Week12)
