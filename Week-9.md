@@ -22,4 +22,4 @@ Post your markov chain hw
 
 [Chan](https://github.com/passsist11/code2_test-1/tree/master/Week9_HW)
 
-[deanna] (https://github.com/deannadarling/code2_test/tree/master/week9/week9hw)
+[deanna](https://github.com/deannadarling/code2_test/tree/master/week9/week9hw)
