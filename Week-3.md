@@ -24,4 +24,4 @@
 
 [Sharon](https://github.com/sharonohmg/CODE2/tree/master/WEEK3)
 
-[Chan](https://github.com/passsist11/code2_test-1/tree/master/week3)
+[Chan](https://github.com/passsist11/code2_test-1/tree/master/Week3_HW__REVISED_)
